@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Web Security Basics",
+    "author": "M. Weber",
+    "year": 2024,
+    "category": "Web Security",
+    "level": "Beginner",
+    "location": "Shelf A1",
+    "summary": "A short introduction to common web risks, safe login design and basic protection methods.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "HTTP and HTTPS",
+        "keywords": ["http", "https", "tls", "browser"],
+        "description": "Explains how browsers communicate with web servers and why HTTPS matters."
+      },
+      {
+        "number": 2,
+        "title": "Authentication",
+        "keywords": ["login", "password", "authentication", "session"],
+        "description": "Shows how users log in and how sessions keep them authenticated."
+      },
+      {
+        "number": 3,
+        "title": "OWASP Top 10",
+        "keywords": ["owasp", "xss", "sql injection", "csrf"],
+        "description": "Introduces the most common web application security risks."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Network Defense Notes",
+    "author": "S. Hartmann",
+    "year": 2023,
+    "category": "Network Security",
+    "level": "Beginner",
+    "location": "Shelf A2",
+    "summary": "Practical notes about firewalls, network zones and monitoring for small IT environments.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Network Zones",
+        "keywords": ["zone", "dmz", "segmentation", "lan"],
+        "description": "Explains why networks are separated into zones like LAN, DMZ and guest networks."
+      },
+      {
+        "number": 2,
+        "title": "Firewalls",
+        "keywords": ["firewall", "rule", "port", "allow"],
+        "description": "Shows how firewall rules decide which traffic can pass."
+      },
+      {
+        "number": 3,
+        "title": "Monitoring",
+        "keywords": ["monitoring", "log", "alert", "siem"],
+        "description": "Introduces log collection and alerting for suspicious network activity."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Linux for Security Students",
+    "author": "A. Schneider",
+    "year": 2022,
+    "category": "Linux",
+    "level": "Beginner",
+    "location": "Shelf B1",
+    "summary": "A compact guide to Linux commands, permissions and simple log analysis.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Command Line Basics",
+        "keywords": ["linux", "terminal", "bash", "command"],
+        "description": "Covers navigation, files and basic shell commands."
+      },
+      {
+        "number": 2,
+        "title": "Users and Permissions",
+        "keywords": ["permission", "chmod", "user", "group"],
+        "description": "Explains owners, groups and file permissions."
+      },
+      {
+        "number": 3,
+        "title": "System Logs",
+        "keywords": ["log", "journalctl", "syslog", "analysis"],
+        "description": "Shows where important system logs are stored and how to read them."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Digital Forensics Starter",
+    "author": "L. Bauer",
+    "year": 2021,
+    "category": "Forensics",
+    "level": "Intermediate",
+    "location": "Shelf B2",
+    "summary": "An introduction to evidence handling, file metadata and simple investigation workflows.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Evidence Handling",
+        "keywords": ["evidence", "chain of custody", "hash", "integrity"],
+        "description": "Explains how digital evidence is documented and protected."
+      },
+      {
+        "number": 2,
+        "title": "File Metadata",
+        "keywords": ["metadata", "file", "timestamp", "exif"],
+        "description": "Shows how metadata can help answer investigation questions."
+      },
+      {
+        "number": 3,
+        "title": "Report Writing",
+        "keywords": ["report", "documentation", "finding", "case"],
+        "description": "Covers clear documentation of forensic findings."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Cloud Security Essentials",
+    "author": "N. Fischer",
+    "year": 2024,
+    "category": "Cloud Security",
+    "level": "Intermediate",
+    "location": "Shelf C1",
+    "summary": "Core cloud security concepts for identity, storage and secure configuration.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Identity and Access",
+        "keywords": ["cloud", "iam", "identity", "access"],
+        "description": "Explains roles, permissions and least privilege in cloud platforms."
+      },
+      {
+        "number": 2,
+        "title": "Storage Protection",
+        "keywords": ["storage", "bucket", "encryption", "backup"],
+        "description": "Shows how cloud storage can be protected against data leaks."
+      },
+      {
+        "number": 3,
+        "title": "Secure Configuration",
+        "keywords": ["configuration", "hardening", "baseline", "misconfiguration"],
+        "description": "Introduces common cloud misconfigurations and hardening steps."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Incident Response Mini Guide",
+    "author": "K. Wagner",
+    "year": 2023,
+    "category": "Incident Response",
+    "level": "Beginner",
+    "location": "Shelf C2",
+    "summary": "A short playbook for recognizing, analyzing and documenting security incidents.",
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Incident Lifecycle",
+        "keywords": ["incident", "lifecycle", "response", "phase"],
+        "description": "Explains preparation, detection, containment, eradication and recovery."
+      },
+      {
+        "number": 2,
+        "title": "Ticket Documentation",
+        "keywords": ["ticket", "documentation", "service desk", "status"],
+        "description": "Shows what information should be written into an incident ticket."
+      },
+      {
+        "number": 3,
+        "title": "Lessons Learned",
+        "keywords": ["lesson", "review", "improvement", "post incident"],
+        "description": "Explains how teams improve after an incident."
+      }
+    ]
+  }
+]
