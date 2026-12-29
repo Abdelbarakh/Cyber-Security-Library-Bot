@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Security Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="topbar">
+      <span class="logo">CS Library</span>
+      <a href="#books">Books</a>
+      <a href="#assistant">Library Bot</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">Interactive Web Project</p>
+        <h1>Cyber Security Library</h1>
+        <p>
+          Search a small cyber security book collection, browse chapters and ask the bot
+          where a topic can be found.
+        </p>
+      </div>
+      <a class="primary-link" href="#assistant">Ask the bot</a>
+    </section>
+
+    <div class="app-layout">
+      <section>
+        <section class="toolbar" aria-label="Book filters">
+          <label>
+            Search
+            <input id="searchInput" type="search" placeholder="Try firewall, Linux or OWASP">
+          </label>
+          <label>
+            Category
+            <select id="categorySelect">
+              <option value="all">All categories</option>
+            </select>
+          </label>
+        </section>
+
+        <section id="books" class="book-grid" aria-live="polite"></section>
+      </section>
+
+      <aside id="assistant" class="assistant-panel">
+        <p class="eyebrow">Library Bot</p>
+        <h2>Ask about a book, chapter or topic</h2>
+        <p class="small-text">
+          Example questions: Where is the firewall chapter? Which book explains OWASP?
+          Do you have something about incident tickets?
+        </p>
+
+        <div class="chat-box">
+          <div id="chatMessages" class="chat-messages">
+            <p class="bot-message">Hi, I can search the cyber security library for you.</p>
+          </div>
+          <form id="chatForm" class="chat-form">
+            <input id="chatInput" type="text" placeholder="Ask about a topic..." autocomplete="off">
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
