@@ -1,2 +1,38 @@
-# Cyber-Security-Library-Bot
-Recovered personal Node.js course prototype for catalog search and keyword-based cybersecurity book assistance.
+# Cyber Security Library
+
+A small web project for the course Internettechnologien.
+
+## Idea
+
+The website shows a small digital library with cyber security books. Users can search books, filter by category and ask a simple chatbot about books, chapters or topics.
+
+## Technology
+
+- Frontend: HTML, CSS and JavaScript
+- Backend: Node.js with Express
+- Data: Small JSON file in `data/books.json`
+
+## Run
+
+```bash
+npm install
+npm start
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
+
+## Example Bot Questions
+
+- Where is the firewall chapter?
+- Which book explains OWASP?
+- Do you have something about incident tickets?
+- Where can I find Linux permissions?
+
+## Recovered archival version
+Work in progress; recovered from 5 July 2026 archive `library-bot(1).zip`. The updated server implements deterministic keyword matching and varied response templates, not an LLM. Catalog entries are illustrative/unverified, not evidence of real holdings. No copyrighted book text is bundled. Source syntax checks passed with Node.js 24; full app runtime not verified because the environment lacks cached npm dependencies. Use `npm ci` with the original lockfile. No release or production claims.
+
+[Status](STATUS.md) · [Roadmap](ROADMAP.md) · [Architecture](ARCHITECTURE.md) · [Case study](CASE_STUDY.md) · [Security](SECURITY.md)
